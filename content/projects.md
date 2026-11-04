@@ -1,8 +1,8 @@
-### AgentMap (ongoing)
+### AgentMap
 
 Develop an interactive system for visualizing computer-use agent traces, helping people inspect, compare, and edit agent workflows.
 
-Code: coming soon
+**Code**: coming soon
 
 ### EvalPlan (ongoing)
 

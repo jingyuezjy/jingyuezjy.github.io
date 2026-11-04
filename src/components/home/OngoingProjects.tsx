@@ -29,6 +29,9 @@ export default function OngoingProjects({ content, title }: OngoingProjectsProps
                                 {children}
                             </p>
                         ),
+                        strong: ({ children }) => (
+                            <strong className="font-medium text-accent">{children}</strong>
+                        ),
                         a: ({ ...props }) => (
                             <a
                                 {...props}
