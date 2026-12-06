@@ -13,7 +13,7 @@ export const artworks = [
   {
     slug: 'ripple-of-changes',
     title: 'Ripple of Changes',
-    description: 'A painting of the p5.js repository, drawn from its commits, pull requests, and stars.',
+    description: 'Ripples trace the history of a GitHub repository, leaving marks on the canvas as they fade.',
     liveCover: true,
     proceduralCover: true,
     coverWidth: 1280,
