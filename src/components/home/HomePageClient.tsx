@@ -19,7 +19,6 @@ export interface SectionConfig {
   id: string;
   type: 'markdown' | 'publications' | 'projects' | 'list' | 'announcement';
   title?: string;
-  workshop_title?: string;
   credits?: string;
   source?: string;
   filter?: string;
