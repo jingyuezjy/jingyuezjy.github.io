@@ -1,6 +1,6 @@
 ### AgentMap
 
-Develop an interactive system for visualizing computer-use agent traces, helping people inspect, compare, and edit agent workflows.
+An interactive system for helping people inspect, compare, and edit computer-use agent workflows.
 
 **Code**: coming soon
 

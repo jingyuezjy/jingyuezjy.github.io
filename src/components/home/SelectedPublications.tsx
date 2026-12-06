@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Publication } from '@/types/publication';
 import { useMessages } from '@/lib/i18n/useMessages';
 import FormattedBibTeXText from '@/components/publications/FormattedBibTeXText';
+import PublicationAuthors from '@/components/publications/PublicationAuthors';
 import OngoingProjects from './OngoingProjects';
 
 interface SelectedPublicationsProps {
@@ -68,17 +69,7 @@ export default function SelectedPublications({ id, publications, title, projects
                             )}
                         </h3>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1">
-                            {pub.authors.map((author, idx) => (
-                                <span key={idx}>
-                                    <span className={`${author.isHighlighted ? 'font-semibold text-accent' : ''} ${author.isCoAuthor ? `underline underline-offset-4 ${author.isHighlighted ? 'decoration-accent' : 'decoration-neutral-400'}` : ''}`}>
-                                        {author.name}
-                                    </span>
-                                    {author.isCorresponding && (
-                                        <sup className={`ml-0 ${author.isHighlighted ? 'text-accent' : 'text-neutral-600 dark:text-neutral-500'}`}>†</sup>
-                                    )}
-                                    {idx < pub.authors.length - 1 && ', '}
-                                </span>
-                            ))}
+                            <PublicationAuthors authors={pub.authors} />
                         </p>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-2">
                             {pub.venue ? `${pub.venue} ${pub.year}` : pub.journal || pub.conference}

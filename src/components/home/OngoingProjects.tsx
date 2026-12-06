@@ -30,7 +30,7 @@ export default function OngoingProjects({ content, title }: OngoingProjectsProps
                             </p>
                         ),
                         strong: ({ children }) => (
-                            <strong className="font-medium text-accent">{children}</strong>
+                            <strong className="font-medium text-accent underline underline-offset-4">{children}</strong>
                         ),
                         a: ({ ...props }) => (
                             <a

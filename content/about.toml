@@ -9,6 +9,12 @@ research_interests = [
 ]
 
 [[sections]]
+id = "heal-workshop"
+type = "markdown"
+source = "heal-workshop.md"
+title = "CHI ’27 Workshop · HEAL IV"
+
+[[sections]]
 id = "about"
 type = "markdown"
 source = "bio.md"
