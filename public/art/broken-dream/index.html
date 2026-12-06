@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Broken Dream</title>
+  <script>
+    if (new URLSearchParams(location.search).has("preview")) document.documentElement.classList.add("preview");
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { background: linear-gradient(160deg, #e8e0f4, #d8e6f1); color: #282335; font: 14px/1.4 system-ui, sans-serif; }
+    main { height: 100%; display: grid; place-items: center; }
+    canvas { display: block; touch-action: none; }
+    aside { position: absolute; right: 12px; bottom: 12px; display: grid; justify-items: end; gap: 6px; max-width: calc(100% - 24px); }
+    button, output:not(:empty) { background: #faf8ffed; border: 1px solid #6c608e55; border-radius: 5px; padding: 6px 10px; color: #312745; }
+    button { cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 2px solid #564c8f; outline-offset: 2px; }
+    .preview body { background: transparent; }
+    .preview aside, .preview #p5_loading { display: none; }
+  </style>
+</head>
+<body>
+  <main id="artwork"></main>
+  <aside aria-label="Hand tracking">
+    <output id="camera-status" aria-live="polite"></output>
+    <button id="camera-toggle" type="button" aria-pressed="false">Enable camera</button>
+  </aside>
+  <script src="../vendor/p5.min.js"></script>
+  <script src="input.js"></script>
+  <script src="scene.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

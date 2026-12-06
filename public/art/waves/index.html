@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luminescent Waves · Jingyue Zhang</title>
+  <style>
+    :root { color-scheme: dark; background: #12252b; }
+    html, body, main { margin: 0; width: 100%; height: 100%; }
+    main { display: grid; place-items: center; }
+    canvas.p5Canvas {
+      display: block;
+      width: min(100vw, 56.25vh) !important;
+      height: auto !important;
+      max-height: 100vh;
+      touch-action: none;
+    }
+    canvas:focus-visible { outline: 2px solid white; outline-offset: -3px; }
+  </style>
+  <script defer src="/art/vendor/p5.min.js"></script>
+  <script defer src="shaders.js"></script>
+  <script defer src="waves.js"></script>
+</head>
+<body>
+  <main id="artwork"></main>
+</body>
+</html>

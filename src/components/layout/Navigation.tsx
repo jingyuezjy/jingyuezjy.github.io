@@ -127,7 +127,7 @@ export default function Navigation({
 
   const isItemActive = (item: SiteConfig['navigation'][number]) =>
     enableOnePageMode && isSectionItem(item)
-      ? activeHash === `#${item.target}` || (!activeHash && item.target === 'about')
+      ? pathname === '/' && (activeHash === `#${item.target}` || (!activeHash && item.target === 'about'))
       : (item.href === '/'
         ? pathname === '/'
         : pathname.startsWith(item.href));

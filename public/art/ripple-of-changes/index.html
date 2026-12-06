@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ripple of Changes</title>
+  <script>
+    if (new URLSearchParams(location.search).has('preview')) {
+      document.documentElement.classList.add('preview');
+    }
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; }
+    body {
+      display: grid;
+      grid-template-rows: minmax(0, 1fr) auto;
+      color: #393429;
+      background: #fff8f0;
+      font: 14px/1.3 Inter, system-ui, sans-serif;
+    }
+    #painting {
+      display: grid;
+      place-items: center;
+      min-height: 0;
+      overflow: hidden;
+      container-type: size;
+    }
+    html:not(.preview) #painting {
+      background: url('opening-paint.webp') center / contain no-repeat;
+    }
+    #painting canvas { display: block; width: min(100cqw, 100cqh) !important; height: auto !important; }
+    #controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: .75rem;
+      padding: .55rem .75rem;
+      border-top: 1px solid #e6dccd;
+      background: #fffbf5;
+    }
+    button, select {
+      min-height: 2.5rem;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      border: 0;
+      border-radius: 100px;
+      padding: 0 .7rem;
+      background: transparent;
+    }
+    #playback { min-width: 6rem; background: #34392f; color: #fffdf8; font-weight: 600; }
+    #playback:hover { background: #4a5043; }
+    .play-icon { width: .65rem; height: .75rem; border-inline: 3px solid currentColor; }
+    #playback[data-paused="true"] .play-icon {
+      height: 0;
+      border: 0;
+      border-block: .4rem solid transparent;
+      border-left: .65rem solid currentColor;
+    }
+    .speed { display: inline-flex; align-items: center; gap: .4rem; color: #625b4e; }
+    #speed { padding: 0 .3rem; background: transparent; border: 0; font-weight: 600; color: #393429; }
+    #restart { color: #625b4e; }
+    #restart:hover, #speed:hover { background: #f2eade; }
+    :is(button, select):focus-visible { outline: 2px solid #7c5d2c; outline-offset: 2px; }
+    :is(button, select):disabled { opacity: .55; cursor: default; }
+    #p5_loading, .preview #controls { display: none; }
+    .preview body { grid-template-rows: minmax(0, 1fr); }
+
+    @media (max-width: 370px) {
+      #controls { gap: .25rem; padding: .4rem .25rem; font-size: .8rem; }
+      #playback { min-width: 5.35rem; }
+      .speed { gap: .1rem; }
+      #restart { padding-inline: .3rem; }
+    }
+  </style>
+</head>
+<body>
+  <main id="painting" aria-label="A generative portrait of the processing/p5.js repository"></main>
+  <div id="controls" role="group" aria-label="Painting controls">
+    <button id="playback" type="button" data-paused="false" disabled>
+      <span class="play-icon" aria-hidden="true"></span><span id="playback-label">Pause</span>
+    </button>
+    <label class="speed">Speed <select id="speed" disabled>
+      <option value="1">1×</option><option value="4">4×</option><option selected value="8">8×</option><option value="12">12×</option>
+    </select></label>
+    <button id="restart" type="button" disabled>Replay from blank</button>
+  </div>
+  <script>
+    if (document.documentElement.classList.contains('preview')) document.body.inert = true;
+  </script>
+  <script src="/art/vendor/p5.min.js"></script>
+  <script src="brush-history.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

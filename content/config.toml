@@ -48,3 +48,9 @@ title = "Teaching"
 type = "page"
 target = "teaching"
 href = "/#teaching"
+
+[[navigation]]
+title = "Gallery"
+type = "link"
+target = "gallery"
+href = "/gallery/"
