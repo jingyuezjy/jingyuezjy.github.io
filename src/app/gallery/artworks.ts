@@ -13,7 +13,7 @@ export const artworks = [
   {
     slug: 'ripple-of-changes',
     title: 'Ripple of Changes',
-    description: 'Ripple of Changes turns activity from any GitHub repository into ripples that leave brushstrokes on the canvas.',
+    description: 'Creating a visual history for any GitHub repository.',
     liveCover: true,
     proceduralCover: true,
     coverWidth: 1280,
