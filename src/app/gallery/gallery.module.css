@@ -82,11 +82,11 @@
 
 .caption { padding-top: .85rem; }
 .caption h2 { font-size: clamp(1.35rem, 2.3vw, 1.65rem); font-weight: 600; }
-.description, .controls { color: var(--neutral-600); line-height: 1.65; }
+.description, .artistNote { color: var(--neutral-600); line-height: 1.65; }
 .description { margin: .45rem 0 .65rem; font-size: .94rem; line-height: 1.5; }
 .play { font-size: .9rem; }
 
-.play, .back, .tools a {
+.play, .back, .tools a, .credit a {
   font-weight: 500;
   color: var(--primary);
   text-decoration: underline;
@@ -94,8 +94,8 @@
   text-underline-offset: .28em;
 }
 
-.work:hover .play, .back:hover, .tools a:hover { text-decoration-color: currentColor; }
-.workLink:focus-visible::after, .back:focus-visible, .tools a:focus-visible {
+.work:hover .play, .back:hover, .tools a:hover, .credit a:hover { text-decoration-color: currentColor; }
+.workLink:focus-visible::after, .back:focus-visible, .tools a:focus-visible, .credit a:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 5px;
 }
@@ -103,7 +103,8 @@
 .viewer { padding-top: 2rem; }
 .viewerHead { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .75rem 1.5rem; margin: 1.2rem 0 .55rem; }
 .tools { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: .92rem; }
-.controls { margin-bottom: 1.25rem; }
+.artistNote { max-width: 65ch; margin-bottom: 1.25rem; }
+.credit { margin-top: .75rem; font-size: .875rem; color: var(--neutral-600); }
 .frame {
   display: block;
   width: 100%;

@@ -32,9 +32,14 @@ export default async function ArtworkPage({ params }: Props) {
           <a href={art.source} target="_blank" rel="noreferrer">Source ↗</a>
         </div>
       </div>
-      <p className={styles.controls}>{art.controls}</p>
+      <p className={styles.artistNote}>{art.artistNote}</p>
       <iframe src={canvas} title={art.title} className={styles.frame}
         allow={art.slug === 'broken-dream' ? 'camera' : undefined} />
+      {art.inspiration && (
+        <p className={styles.credit}>
+          Inspired by {art.inspiration.artist}’s <a href={art.inspiration.url}><cite>{art.inspiration.title}</cite> ({art.inspiration.year})</a>.
+        </p>
+      )}
     </div>
   );
 }

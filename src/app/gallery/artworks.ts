@@ -7,7 +7,7 @@ export const artworks = [
     coverWidth: 720,
     coverHeight: 1020,
     alt: 'Overlapping glass fragments in lavender, blue and pink.',
-    controls: 'Drag across the glass, or turn on the camera and move your hand.',
+    artistNote: 'The glass comes back together a little differently, like a dream you try to piece together after waking.',
     source: 'https://github.com/jingyuezjy/Interaction_vernissage/tree/main/broken_dream',
   },
   {
@@ -19,7 +19,7 @@ export const artworks = [
     coverWidth: 1280,
     coverHeight: 1280,
     alt: 'Dense, colorful brushstrokes swirl across a square of pale paper.',
-    controls: 'Pause to let the ripples fade and see the brushstrokes underneath.',
+    artistNote: 'Every team has its own rhythm. Here, the traces people leave in a shared codebase build up into a painting of how they work together.',
     source: 'https://github.com/jingyuezjy/IFT6256-Artwork/tree/main/Work-3',
   },
   {
@@ -30,7 +30,8 @@ export const artworks = [
     coverWidth: 640,
     coverHeight: 1138,
     alt: 'A painted seascape with layered wave crests under an open sky.',
-    controls: 'Move up or down to shift the sun, and left or right to bend the waves. The arrow keys work too.',
+    artistNote: 'A Bézier curve rises into a crest, catches the light, and breaks into spray.',
+    inspiration: { title: 'Island', artist: 'Che-Yu Wu', year: 2022, url: 'https://cheyuwu.com/zh/work/fabdao/' },
     source: 'https://github.com/jingyuezjy/IFT6256-Artwork/tree/main/Work-2',
   },
 ];
