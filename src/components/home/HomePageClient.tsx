@@ -2,6 +2,7 @@
 
 import Profile from '@/components/home/Profile';
 import About from '@/components/home/About';
+import WorkshopAnnouncement from '@/components/home/WorkshopAnnouncement';
 import SelectedPublications from '@/components/home/SelectedPublications';
 import OngoingProjects from '@/components/home/OngoingProjects';
 import News, { NewsItem } from '@/components/home/News';
@@ -14,10 +15,12 @@ import { Publication } from '@/types/publication';
 import { CardPageConfig, PublicationPageConfig, TextPageConfig } from '@/types/page';
 import { useLocaleStore } from '@/lib/stores/localeStore';
 
-interface SectionConfig {
+export interface SectionConfig {
   id: string;
-  type: 'markdown' | 'publications' | 'projects' | 'list';
+  type: 'markdown' | 'publications' | 'projects' | 'list' | 'announcement';
   title?: string;
+  label?: string;
+  credits?: string;
   source?: string;
   filter?: string;
   limit?: number;
@@ -76,6 +79,8 @@ export default function HomePageClient({ dataByLocale, defaultLocale }: HomePage
             >
               {page.type === 'about' && page.sections.map((section: SectionConfig) => {
                 switch (section.type) {
+                  case 'announcement':
+                    return <WorkshopAnnouncement key={section.id} section={section} />;
                   case 'markdown':
                     return (
                       <About

@@ -10,9 +10,11 @@ research_interests = [
 
 [[sections]]
 id = "heal-workshop"
-type = "markdown"
+type = "announcement"
 source = "heal-workshop.md"
-title = "CHI ’27 Workshop · HEAL IV"
+title = "HEAL IV at CHI ’27"
+label = "Workshop update"
+credits = "Ian Arawjo, **Jingyue Zhang**, Wesley Hanwen Deng, Yu Lu Liu, Han Jiang, Valerie Chen, Eugene Syriani, Haotian Li, Willem van der Maden, Juho Kim, Q. Vera Liao, Wei Xu, Motahhare Eslami, Ziang Xiao"
 
 [[sections]]
 id = "about"
