@@ -1,3 +1,1 @@
-I’m co-organizing the Fourth Workshop on Human-Centered Evaluation and Auditing of Language Models at CHI ’27. This year’s theme is *Evaluating Evaluations*.
-
-We’ll share the workshop website here soon. Stay tuned!
+I’m helping organize this year’s HEAL workshop on what makes a good language model evaluation. Stay tuned for the workshop site!
