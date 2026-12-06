@@ -25,7 +25,7 @@ export const artworks = [
   {
     slug: 'waves',
     title: 'Luminescent Waves',
-    description: 'A thin line of light follows each crest and breaks into spray.',
+    description: 'Layers of Bézier curves swell into glowing waves.',
     liveCover: true,
     coverWidth: 640,
     coverHeight: 1138,
