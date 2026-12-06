@@ -2,7 +2,7 @@ export const artworks = [
   {
     slug: 'broken-dream',
     title: 'Broken Dream',
-    description: 'Move across the glass to scatter the shards.',
+    description: 'A gesture scatters the glass. The pieces settle into a new pattern.',
     liveCover: true,
     coverWidth: 720,
     coverHeight: 1020,
@@ -25,7 +25,7 @@ export const artworks = [
   {
     slug: 'waves',
     title: 'Luminescent Waves',
-    description: 'Waves drawn with Bézier curves. Each time you open the piece, the colors change.',
+    description: 'A thin line of light follows each crest and breaks into spray.',
     liveCover: true,
     coverWidth: 640,
     coverHeight: 1138,
